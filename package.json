@@ -10,6 +10,7 @@
     "pdf-ua",
     "sanity",
     "sanity-plugin",
+    "sanity-studio-plugin",
     "section-508",
     "wcag"
   ],
@@ -55,25 +56,25 @@
   },
   "dependencies": {},
   "devDependencies": {
-    "@sanity/pkg-utils": "^13.0.0",
-    "@sanity/plugin-kit": "^10.0.9",
+    "@sanity/pkg-utils": "^14.3.8",
+    "@sanity/plugin-kit": "^12.3.0",
     "@types/react": "^19.3.0",
-    "oxfmt": "^0.68.0",
-    "oxlint": "^1.83.0",
-    "oxlint-tsgolint": "^7.0.2001",
-    "react": "^19.3.0",
-    "react-dom": "^19.3.0",
-    "sanity": "^6.13.2",
-    "styled-components": "^6.5.3",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.100.0",
+    "oxlint-tsgolint": "^7.1.2000",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sanity": "^7.1.0",
+    "styled-components": "^6.7.0",
     "typescript": "^6.0.3"
   },
   "peerDependencies": {
-    "react": "^18 || ^19",
-    "sanity": "^5 || ^6.0.0-0"
+    "react": "^19.2.2",
+    "sanity": "^6.27.0 || ^7.0.0"
   },
   "browserslist": "extends @sanity/browserslist-config",
   "engines": {
-    "node": ">=20.19 <22 || >=22.12"
+    "node": ">=22.12"
   },
   "sanityPlugin": {
     "verifyPackage": {
